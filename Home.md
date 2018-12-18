@@ -7,3 +7,6 @@ From the makers themselves:
 
 ## What is Katoolin?
 Katoolin is a utility project created by LionSec to allow users to install Kali Tools on Ubuntu or Debian and be able to use the tools without having to install the actual Kali OS.
+
+## How can you support Offensive Security?
+It's simple, just use their services when you need expertise in securitizing your enterprise and/or take their courses and get certified. See more here: https://www.offensive-security.com/
